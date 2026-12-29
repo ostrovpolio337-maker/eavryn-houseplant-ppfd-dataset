@@ -1,0 +1,93 @@
+# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.1`)
+
+An open, machine-readable horticultural lighting reference dataset compiled by the **EAVRYN Optical & Engineering Desk** for indoor growers, botanical writers, extension educators, and lighting specifiers.
+
+- **Web Study & Interactive Tables:** https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/
+- **Direct CSV Endpoint:** https://eavryn.com/datasets/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv
+- **Live Interactive Tools (Zero-Ad):**
+  - [Houseplant Footcandle / Lux ⇄ PPFD & DLI Converter](https://eavryn.com/tools/houseplant-ppfd-dli-and-footcandle-calculator/)
+  - [IKEA® 8-Cabinet Greenhouse Clearance & Shelf PPFD SVG Planner](https://eavryn.com/tools/ikea-greenhouse-cabinet-lighting-planner/)
+  - [Multi-Factor Houseplant Light & Leaf Symptom Diagnoser](https://eavryn.com/tools/houseplant-light-symptom-diagnoser/)
+  - [LED Grow Light Electricity Cost Calculator (US / UK / AU)](https://eavryn.com/tools/grow-light-electricity-cost-calculator/)
+  - [Free Standalone `<iframe>` Embeddable Widgets](https://eavryn.com/embed-tools/)
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE)
+
+---
+
+## Repository Contents
+
+| File | Description |
+|---|---|
+| [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv) | Exact 10-column UTF-8 CSV covering 20 indoor houseplant species + 6 common glazing/acrylic PAR transmission reference tiers (`27` lines incl. header) |
+| [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json) | Structured JSON representation of the exact same dataset + conversion constants |
+| [`CHANGELOG.md`](./CHANGELOG.md) | Version history and schema integrity notes |
+| [`LICENSE`](./LICENSE) | Full CC BY 4.0 license text |
+
+---
+
+## Core Photometric Conversion Constants
+
+For broadband **3000K CRI ≥95 (`R9 ≥85–92`) phosphor-converted warm-white LEDs**:
+
+- **Footcandles to PPFD:** `1 µmol/m²/s ≈ 4.6 Footcandles (fc)`
+- **Lux to PPFD:** `1 µmol/m²/s ≈ 49.5 Lux (lx)`
+- **Daily Light Integral (DLI):** `DLI (mol/m²/day) = PPFD (µmol/m²/s) × Hours/Day × 0.0036`
+
+> **Spectrum Note:** Footcandle/Lux-to-PPFD conversion factors depend on spectral power distribution (e.g., ~`4.6 fc/µmol` for 3000K CRI 95+ warm white LEDs, ~`5.0 fc/µmol` for natural daylight, ~`6.2 fc/µmol` for cool 5000K–6500K LEDs). Narrow-band purple/blurple LEDs cannot be converted reliably from Lux or Footcandles and require a quantum PAR sensor.
+
+---
+
+## CSV Schema (`10` Columns)
+
+| Column | Description |
+|---|---|
+| `section` | `species_reference` or `glazing_reference` |
+| `item_name` | Common plant name or glazing/shelf material |
+| `botanical_or_material` | Botanical taxa or glazing composition |
+| `target_ppfd_umol_m2_s` | Target canopy PPFD range (`µmol/m²/s`, blank for glazing rows) |
+| `footcandles_3000k_cri95` | Derived 3000K CRI 95+ Footcandle range (`fc`, blank for glazing rows) |
+| `dli_12h_mol_m2_d` | Derived 12-hour DLI range (`mol/m²/day`, blank for glazing rows) |
+| `photoperiod_hours` | Typical daily photoperiod window |
+| `humidity_rh_or_par_transmittance` | Typical indoor RH target (species) or 400–700 nm PAR transmission range (glazing) |
+| `notes` | Horticultural canopy cues or optical transmission notes |
+| `source_url` | Canonical EAVRYN reference URL |
+
+---
+
+## Reference Optical Glazing Transmission Ranges (400–700 nm)
+
+| Material / Glazing Type | Reference PAR Passed | Typical Loss |
+|---|---:|---:|
+| Optical Cast Acrylic Shelf (9.5–10 mm PMMA) | `91% – 93%` | `7% – 9%` |
+| Clear Terrarium / Cloche Glass (3 mm Dry) | `88% – 92%` | `8% – 12%` |
+| Stock IKEA Tempered Glass Shelf (4–5 mm) | `86% – 90%` | `10% – 14%` |
+| Condensation-Beaded Terrarium Lid | `80% – 85%` | `15% – 20%` |
+| Frosted / Acid-Etched Privacy Glass | `62% – 75%` | `25% – 38%` |
+| Double-Pane Low-E Apartment Window | `60% – 72%` | `28% – 40%` |
+
+*Values represent compiled visible-spectrum optical reference ranges; actual transmittance varies by glass coating formulation, iron content, thickness, and angle of incidence.*
+
+---
+
+## Embedding Zero-Ad Interactive Calculators
+
+Bloggers, nurseries, and educators can embed standalone `<8 KB` HTML `<iframe>` widgets with zero third-party ad trackers or injected host links:
+
+```html
+<!-- Footcandle / Lux -> PPFD & DLI Converter -->
+<iframe src="https://eavryn.com/embed/ppfd-calculator/" title="Houseplant PPFD & DLI Calculator" width="100%" height="365" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
+
+<!-- IKEA 8-Cabinet Greenhouse Clearance & Shelf PPFD Spec -->
+<iframe src="https://eavryn.com/embed/ikea-cabinet-planner/" title="IKEA 8-Cabinet Greenhouse Lighting Planner" width="100%" height="375" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
+
+<!-- LED Grow Light Electricity Cost Calculator (US / UK / AU / CA / EU) -->
+<iframe src="https://eavryn.com/embed/electricity-cost-calculator/" title="LED Grow Light Electricity Cost Calculator" width="100%" height="330" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
+```
+
+---
+
+## Citation
+
+> EAVRYN Optical & Engineering Desk (2026). *Indoor Houseplant PPFD, 3000K Footcandle Conversion & Glazing PAR Reference Dataset (v1.1)* [Data set]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/
+
+Issues, horticultural corrections, and peer pull requests are welcome. Contact: `pr@eavryn.com`
