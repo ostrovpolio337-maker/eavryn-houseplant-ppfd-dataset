@@ -20,8 +20,25 @@ An open, machine-readable horticultural lighting reference dataset compiled by t
 |---|---|
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv) | Exact 10-column UTF-8 CSV covering 20 indoor houseplant species + 6 common glazing/acrylic PAR transmission reference tiers (`27` lines incl. header) |
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json) | Structured JSON representation of the exact same dataset + conversion constants |
+| [`infographics/`](./infographics/) | 3 high-resolution (`1000×1500` PNG) CC BY 4.0 visual reference posters (20-species chart, IKEA 8-cabinet millimeter chart, glazing PAR loss chart) |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Version history and schema integrity notes |
 | [`LICENSE`](./LICENSE) | Full CC BY 4.0 license text |
+
+---
+
+## Downloadable CC BY 4.0 Visual Reference Posters (`1000×1500` PNG)
+
+Free to save, print, repost on gardening blogs, or share in plant communities with plain attribution (`EAVRYN Optical & Engineering Desk — CC BY 4.0`):
+
+1. **[20 Houseplants: Exact PPFD, 3000K Footcandles & 12h DLI Cheat Sheet](./infographics/eavryn-20-houseplants-ppfd-footcandle-cheat-sheet-2026.png)**
+2. **[IKEA® 8 Greenhouse Cabinets: Interior Clearance & Shelf PPFD Millimeter Chart](./infographics/eavryn-ikea-8-cabinets-clearance-millimeter-chart-2026.png)**
+3. **[How Much Plant Light Do Glass, Acrylic & Low-E Windows Block? (400–700 nm)](./infographics/eavryn-glass-acrylic-lowe-window-par-loss-chart-2026.png)**
+
+<p align="center">
+  <img src="./infographics/eavryn-20-houseplants-ppfd-footcandle-cheat-sheet-2026.png" alt="20 Houseplants PPFD, Footcandles and 12h DLI Cheat Sheet (CC BY 4.0)" width="31%" />
+  <img src="./infographics/eavryn-ikea-8-cabinets-clearance-millimeter-chart-2026.png" alt="IKEA 8 Greenhouse Cabinets Millimeter Clearance and PPFD Chart (CC BY 4.0)" width="31%" />
+  <img src="./infographics/eavryn-glass-acrylic-lowe-window-par-loss-chart-2026.png" alt="Glass, Cast Acrylic and Low-E Window PAR Light Loss Chart (CC BY 4.0)" width="31%" />
+</p>
 
 ---
 
