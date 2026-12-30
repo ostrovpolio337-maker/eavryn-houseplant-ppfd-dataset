@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4 (2026-12-30)
+- Expanded the canonical CC BY 4.0 species reference dataset from 20 to **32 indoor houseplant species** (+12 high-demand profiles: African Violet, Begonia Maculata/Rex, Nepenthes/Pinguicula carnivores, Ficus Audrey/Weeping Fig, Money Tree & Indoor Palms, Jade Plant/Echeveria, Peace Lily/Aglaonema, Boston/Maidenhair Ferns, Pilea/Peperomia, Christmas Cactus/Rhipsalis, Marble Queen Pothos/Scindapsus, and Monstera Adansonii/Esqueleto).
+- Synchronized both CSV (`38` data rows) and structured JSON exports with zero schema drift.
+- Added links to the new interactive Grow Light Hanging Height & Beam Coverage Calculator and `/press/` media data desk.
+
 ## v1.3 (2026-12-30)
 - Added `CITATION.cff` for formal academic, blog, and horticultural software citation.
 - Added zero-dependency Python (`scripts/ppfd_dli_converter.py`) and JavaScript (`scripts/ppfd_dli_converter.js`) conversion libraries for 3000K CRI 95+ Footcandle / Lux -> PPFD -> DLI and glazing transmission calculations (ready for Home Assistant, ESPHome, and custom scripts).
