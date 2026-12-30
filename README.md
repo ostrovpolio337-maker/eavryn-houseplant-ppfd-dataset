@@ -1,4 +1,4 @@
-# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.3`)
+# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.4`)
 
 An open, machine-readable horticultural lighting reference dataset compiled by the **EAVRYN Optical & Engineering Desk** for indoor growers, botanical writers, extension educators, and lighting specifiers.
 
@@ -6,7 +6,9 @@ An open, machine-readable horticultural lighting reference dataset compiled by t
 - **Direct CSV Endpoint:** https://eavryn.com/datasets/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv
 - **Live Interactive Tools (Zero-Ad):**
   - [Houseplant Footcandle / Lux ⇄ PPFD & DLI Converter](https://eavryn.com/tools/houseplant-ppfd-dli-and-footcandle-calculator/)
+  - [Grow Light Hanging Height & Beam Coverage Calculator](https://eavryn.com/tools/grow-light-hanging-height-and-beam-calculator/)
   - [IKEA® 8-Cabinet Greenhouse Clearance & Shelf PPFD SVG Planner](https://eavryn.com/tools/ikea-greenhouse-cabinet-lighting-planner/)
+  - [Press Kit & Quotable Photometric Data Bank](https://eavryn.com/press/)
   - [Multi-Factor Houseplant Light & Leaf Symptom Diagnoser](https://eavryn.com/tools/houseplant-light-symptom-diagnoser/)
   - [LED Grow Light Electricity Cost Calculator (US / UK / AU)](https://eavryn.com/tools/grow-light-electricity-cost-calculator/)
   - [Free Standalone `<iframe>` Embeddable Widgets](https://eavryn.com/embed-tools/)
@@ -18,7 +20,7 @@ An open, machine-readable horticultural lighting reference dataset compiled by t
 
 | File | Description |
 |---|---|
-| [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv) | Exact 10-column UTF-8 CSV covering 20 indoor houseplant species + 6 common glazing/acrylic PAR transmission reference tiers (`27` lines incl. header) |
+| [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv) | Exact 10-column UTF-8 CSV covering 32 indoor houseplant species + 6 common glazing/acrylic PAR transmission reference tiers (`39` lines incl. header) |
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json) | Structured JSON representation of the exact same dataset + conversion constants |
 | [`infographics/`](./infographics/) | 3 high-resolution (`1000×1500` PNG) CC BY 4.0 visual reference posters (20-species chart, IKEA 8-cabinet millimeter chart, glazing PAR loss chart) |
 | [`scripts/ppfd_dli_converter.py`](./scripts/ppfd_dli_converter.py) & [`.js`](./scripts/ppfd_dli_converter.js) | Zero-dependency Python & JavaScript utilities for Footcandle/Lux ⇄ PPFD ⇄ DLI & glazing PAR transmission (Home Assistant, ESPHome, DIY sensors) |
