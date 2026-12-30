@@ -1,4 +1,4 @@
-# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.1`)
+# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.3`)
 
 An open, machine-readable horticultural lighting reference dataset compiled by the **EAVRYN Optical & Engineering Desk** for indoor growers, botanical writers, extension educators, and lighting specifiers.
 
@@ -21,6 +21,8 @@ An open, machine-readable horticultural lighting reference dataset compiled by t
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.csv) | Exact 10-column UTF-8 CSV covering 20 indoor houseplant species + 6 common glazing/acrylic PAR transmission reference tiers (`27` lines incl. header) |
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json) | Structured JSON representation of the exact same dataset + conversion constants |
 | [`infographics/`](./infographics/) | 3 high-resolution (`1000×1500` PNG) CC BY 4.0 visual reference posters (20-species chart, IKEA 8-cabinet millimeter chart, glazing PAR loss chart) |
+| [`scripts/ppfd_dli_converter.py`](./scripts/ppfd_dli_converter.py) & [`.js`](./scripts/ppfd_dli_converter.js) | Zero-dependency Python & JavaScript utilities for Footcandle/Lux ⇄ PPFD ⇄ DLI & glazing PAR transmission (Home Assistant, ESPHome, DIY sensors) |
+| [`CITATION.cff`](./CITATION.cff) | Standard citation metadata file (enables GitHub's native "Cite this repository" BibTeX/APA button) |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Version history and schema integrity notes |
 | [`LICENSE`](./LICENSE) | Full CC BY 4.0 license text |
 
