@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "EAVRYN Indoor Houseplant PPFD, 3000K Footcandle & Glazing PAR Reference Dataset"
+message: "If you use this horticultural lighting dataset, infographics, or photometric conversion utilities in articles, calculators, Home Assistant dashboards, or research, please cite it as below."
+type: dataset
+authors:
+  - name: "EAVRYN Optical & Engineering Desk"
+    website: "https://eavryn.com/"
+version: "1.3"
+date-released: "2026-12-30"
+license: "CC-BY-4.0"
+url: "https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/"
+repository-code: "https://github.com/ostrovpolio337-maker/eavryn-houseplant-ppfd-dataset"
+keywords:
+  - "houseplants"
+  - "ppfd"
+  - "dli"
+  - "footcandles"
+  - "grow-lights"
+  - "horticulture"
+  - "ikea-greenhouse-cabinet"
+  - "open-data"
