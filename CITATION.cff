@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "EAVRYN Optical & Engineering Desk"
     website: "https://eavryn.com/"
-version: "1.4"
-date-released: "2026-12-30"
+version: "1.5"
+date-released: "2027-01-02"
 license: "CC-BY-4.0"
 url: "https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/"
 repository-code: "https://github.com/ostrovpolio337-maker/eavryn-houseplant-ppfd-dataset"
