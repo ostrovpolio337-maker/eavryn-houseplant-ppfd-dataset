@@ -1,4 +1,4 @@
-# EAVRYN 2026 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.4`)
+# EAVRYN 2027 Indoor Houseplant PPFD, Footcandle & Glazing PAR Reference Dataset (`v1.5`)
 
 An open, machine-readable horticultural lighting reference dataset compiled by the **EAVRYN Optical & Engineering Desk** for indoor growers, botanical writers, extension educators, and lighting specifiers.
 
@@ -24,6 +24,7 @@ An open, machine-readable horticultural lighting reference dataset compiled by t
 | [`data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json`](./data/eavryn-houseplant-ppfd-and-glass-transmission-2026.json) | Structured JSON representation of the exact same dataset + conversion constants |
 | [`infographics/`](./infographics/) | 3 high-resolution (`1000×1500` PNG) CC BY 4.0 visual reference posters (20-species chart, IKEA 8-cabinet millimeter chart, glazing PAR loss chart) |
 | [`scripts/ppfd_dli_converter.py`](./scripts/ppfd_dli_converter.py) & [`.js`](./scripts/ppfd_dli_converter.js) | Zero-dependency Python & JavaScript utilities for Footcandle/Lux ⇄ PPFD ⇄ DLI & glazing PAR transmission (Home Assistant, ESPHome, DIY sensors) |
+| [`scripts/hanging_height_beam_estimator.py`](./scripts/hanging_height_beam_estimator.py) & [`.js`](./scripts/hanging_height_beam_estimator.js) | Zero-dependency Python & JavaScript optical beam-cone diameter & spotlight (`~1/d^1.82`) vs. linear-bar (`~1/d^1.32`) canopy PPFD estimator |
 | [`CITATION.cff`](./CITATION.cff) | Standard citation metadata file (enables GitHub's native "Cite this repository" BibTeX/APA button) |
 | [`CHANGELOG.md`](./CHANGELOG.md) | Version history and schema integrity notes |
 | [`LICENSE`](./LICENSE) | Full CC BY 4.0 license text |
@@ -103,12 +104,18 @@ Bloggers, nurseries, and educators can embed standalone `<8 KB` HTML `<iframe>` 
 
 <!-- LED Grow Light Electricity Cost Calculator (US / UK / AU / CA / EU) -->
 <iframe src="https://eavryn.com/embed/electricity-cost-calculator/" title="LED Grow Light Electricity Cost Calculator" width="100%" height="330" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
+
+<!-- Grow Light Hanging Height & Beam Spread Calculator -->
+<iframe src="https://eavryn.com/embed/hanging-height-calculator/" title="Grow Light Hanging Height & Beam Coverage Calculator" width="100%" height="330" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
+
+<!-- 30-Second Houseplant Light & Leaf Symptom Diagnoser -->
+<iframe src="https://eavryn.com/embed/symptom-diagnoser/" title="30-Second Houseplant Light & Leaf Symptom Diagnoser" width="100%" height="315" style="border:0;max-width:700px;border-radius:8px;" loading="lazy"></iframe>
 ```
 
 ---
 
 ## Citation
 
-> EAVRYN Optical & Engineering Desk (2026). *Indoor Houseplant PPFD, 3000K Footcandle Conversion & Glazing PAR Reference Dataset (v1.1)* [Data set]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/
+> EAVRYN Optical & Engineering Desk (2027). *Indoor Houseplant PPFD, 3000K Footcandle Conversion & Glazing PAR Reference Dataset (v1.5)* [Data set]. Creative Commons Attribution 4.0 International (CC BY 4.0). https://eavryn.com/research/indoor-plant-ppfd-and-glass-transmission-dataset/
 
 Issues, horticultural corrections, and peer pull requests are welcome. Contact: `pr@eavryn.com`
